@@ -34,8 +34,7 @@ REQUIRED = (
     "robots.txt",
     "sitemap.xml",
     "fonts/fonts.css",
-    "images/hassan-square.jpg",
-    "images/hassan-portrait.webp",
+    "images/og-card-v3.jpg",
     "files/Hassan-Tsuma-CV.pdf",
 )
 

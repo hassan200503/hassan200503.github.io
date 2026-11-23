@@ -61,7 +61,8 @@ Current deployment:
 - Deployed version: `4cb96f2d-348b-4070-b3a2-379d049304aa` (2026-11-20)
 - Configured secrets: `ADMIN_PASSPHRASE_HASH`, `ADMIN_PASSPHRASE_SALT`,
   `SESSION_SECRET`, `IPINFO_TOKEN`, `GITHUB_CONTENTS_TOKEN`
-- Optional: `GITHUB_DISPATCH_TOKEN` for immediate rebuilds after a photo upload
+- Optional: `GITHUB_DISPATCH_TOKEN` for immediate rebuilds after an archived
+  photo upload
 
 Redeploy from `analytics-worker/`:
 
@@ -89,8 +90,9 @@ If the database ever has to be recreated:
    Cloudflare, but not company, hosting/VPN/Tor flags.
 6. `npx wrangler secret put GITHUB_CONTENTS_TOKEN` — a fine-grained personal
    access token scoped to **only** `hassan200503/hassan200503.github.io` with
-   `Contents: Read and write`. This is what the dashboard uses to publish an
-   uploaded profile photo; no photo data is stored in D1.
+   `Contents: Read and write`. This is what the dashboard uses to archive an
+   uploaded photo in the repository; no photo data is stored in D1, and the
+   public site does not currently render a profile photo.
 7. `npx wrangler secret put GITHUB_DISPATCH_TOKEN` — optional; a token with
    `Contents: Read and write` on the same repository. With it, an uploaded photo
    triggers the Pages rebuild immediately instead of waiting for the next
