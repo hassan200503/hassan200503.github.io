@@ -26,6 +26,7 @@ PUBLIC_FILES = (
     "contact.html",
     "404.html",
     "projects/rentmanager.html",
+    "Hassan-Tsuma-CV.html",
     # Compatibility redirects for the old Work URLs. They are noindexed and
     # keep existing bookmarks and search results working.
     "work.html",
